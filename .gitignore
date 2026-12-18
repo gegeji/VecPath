@@ -1,0 +1,32 @@
+# Build outputs
+build/
+build-*/
+
+# Optional RoutingKit checkout (see CMakeLists.txt)
+third_party/
+cmake-build-*/
+*.o
+*.a
+
+# Data, indexes, landmark tables, results (pass paths on the command line)
+DATA/
+data/
+*.bin
+*.f32
+*.u32
+*.u16
+*.hnsw
+*.rkch
+results/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors
+.idea/
+.vscode/
+.DS_Store
+*.swp
